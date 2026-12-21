@@ -1,18 +1,10 @@
 <img src="./assets/hero.png" alt="Okymi, cybersecurity student" width="100%">
 
-[Onyx](https://notes.okymi.org/) / [Hack The Box](https://app.hackthebox.com/public/users/2157639) / [LinkedIn](https://www.linkedin.com/in/ali-mahamat-nour-youssouf/) / [htb-terminal](https://github.com/Okymi-X/htb-terminal) / [arsenal](https://github.com/Okymi-X/arsenal) / [Slimy](https://slimy.okymi.org) / [kymo](https://github.com/Okymi-X/kymo)
+[Onyx](https://notes.okymi.org/) / [Hack The Box](https://app.hackthebox.com/public/users/2157639) / [LinkedIn](https://www.linkedin.com/in/ali-mahamat-nour-youssouf/) / [htb-terminal](https://github.com/Okymi-X/htb-terminal) / [arsenal](https://github.com/Okymi-X/arsenal) / [kymo](https://github.com/Okymi-X/kymo)
 
 I am a cybersecurity student focused on offensive security, Active Directory, and automation. I turn lab experience into useful tools and searchable technical references.
 
 ## Selected work
-
-### [Slimy](https://slimy.okymi.org)
-
-<a href="https://slimy.okymi.org">
-  <img src="./assets/slimy-card.png" alt="Slimy, a desktop gel slime with a brain and a genome: 9 providers, 10 expressions, 25 genes, MIT licence" width="100%">
-</a>
-
-An open-source desktop pet in Rust and Tauri: a soft gel body with real physics, a brain you plug into any model, local voice, and a genome that evolves overnight. Every power is refused until you grant it. [Source](https://github.com/Okymi-X/slimy).
 
 ### [Onyx](https://notes.okymi.org/)
 
@@ -46,6 +38,15 @@ A Go package and environment manager for offensive-security tooling with isolate
 
 An open-source tournament manager for CTF events: single and double elimination, round robin, groups and Swiss, with live brackets, stage mode and embeds. Rust, React and SQLite.
 
+## Exploits and lab tools
+
+Smaller tools from labs and CTFs, each with its own README.
+
+- [CVE-2024-34070](https://github.com/Okymi-X/CVE-2024-34070) - Python PoC for the Froxlor stored XSS through failed logins (before 2.1.9), with version checks.
+- [CVE-2021-43798](https://github.com/Okymi-X/CVE-2021-43798) - Grafana arbitrary file read toolkit, with a helper that decrypts datasource secrets.
+- [daloradius_enum](https://github.com/Okymi-X/daloradius_enum) - dependency-free, WPScan-style enumerator for daloRADIUS, with CVE-2023-0048 checks.
+- [pswm_decryptor](https://github.com/Okymi-X/pswm_decryptor) - standalone decryptor for pswm password vault files.
+
 ## Credentials
 
 **Practical labs**
@@ -55,7 +56,7 @@ An open-source tournament manager for CTF events: single and double elimination,
 
 ## Current focus
 
-Offensive-security tooling, Active Directory and Kerberos, security-focused APIs and CLIs, desktop software in Rust, and clear technical documentation.
+Offensive-security tooling, Active Directory and Kerberos, security-focused APIs and CLIs, and clear technical documentation.
 
 ## Principles
 
